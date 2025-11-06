@@ -1,0 +1,117 @@
+[
+  {
+    "pattern": "IndexError",
+    "language": "Python",
+    "explanation": "You tried to access a list index that doesn't exist.",
+    "hint": "Ensure your index is less than the list length (len(list)).",
+    "example": "for i in range(len(my_list)): print(my_list[i])",
+    "frequency": 12
+  },
+  {
+    "pattern": "KeyError",
+    "language": "Python",
+    "explanation": "You tried to access a dictionary key that doesn't exist.",
+    "hint": "Check if the key exists using 'in' before accessing it.",
+    "example": "if 'key' in my_dict: value = my_dict['key']"
+  },
+  {
+    "pattern": "SyntaxError",
+    "language": "Python",
+    "explanation": "There is a mistake in your code syntax.",
+    "hint": "Check for missing colons, brackets, or incorrect indentation.",
+    "example": "if x > 5:\n    print(x)"
+  },
+  {
+    "pattern": "TypeError",
+    "language": "Python",
+    "explanation": "You used a value of the wrong type.",
+    "hint": "Check variable types and convert if necessary.",
+    "example": "str(5) + ' apples'"
+  },
+  {
+    "pattern": "ValueError",
+    "language": "Python",
+    "explanation": "A function received a valid type but inappropriate value.",
+    "hint": "Check the values you pass to functions.",
+    "example": "int('123')"
+  },
+  {
+    "pattern": "NullPointerException",
+    "language": "Java",
+    "explanation": "You are trying to use an object that has not been initialized.",
+    "hint": "Initialize the object before accessing it.",
+    "example": "String s = new String();",
+    "frequency": 5
+  },
+  {
+    "pattern": "ArrayIndexOutOfBoundsException",
+    "language": "Java",
+    "explanation": "You tried to access an array index outside its bounds.",
+    "hint": "Ensure index < array.length.",
+    "example": "for(int i=0; i<array.length; i++)"
+  },
+  {
+    "pattern": "ClassCastException",
+    "language": "Java",
+    "explanation": "You tried to cast an object to a class it is not an instance of.",
+    "hint": "Check object type before casting.",
+    "example": "if(obj instanceof String){ String s = (String)obj; }"
+  },
+  {
+    "pattern": "ArithmeticException",
+    "language": "Java",
+    "explanation": "You performed an illegal arithmetic operation (like division by zero).",
+    "hint": "Check your arithmetic operations.",
+    "example": "int x = 5 / 1;"
+  },
+  {
+    "pattern": "FileNotFoundError",
+    "language": "Python",
+    "explanation": "The file you tried to open does not exist.",
+    "hint": "Check the file path and name.",
+    "example": "open('file.txt', 'r')"
+  },
+  {
+    "pattern": "AttributeError",
+    "language": "Python",
+    "explanation": "You tried to access a property or method that doesn't exist on the object.",
+    "hint": "Check object attributes and spelling.",
+    "example": "my_list.append(5)"
+  },
+  {
+    "pattern": "ImportError",
+    "language": "Python",
+    "explanation": "Python cannot find the module you tried to import.",
+    "hint": "Check module name or install missing packages.",
+    "example": "import math"
+  },
+  {
+    "pattern": "ModuleNotFoundError",
+    "language": "Python",
+    "explanation": "Python cannot find the module you are trying to import.",
+    "hint": "Check spelling or install the module.",
+    "example": "import numpy"
+  },
+  {
+    "pattern": "ZeroDivisionError",
+    "language": "Python",
+    "explanation": "You tried to divide a number by zero.",
+    "hint": "Ensure the denominator is not zero.",
+    "example": "x = 5 / 1"
+  },
+  {
+    "pattern": "NameError",
+    "language": "Python",
+    "explanation": "You used a variable that hasn\u2019t been defined yet.",
+    "hint": "Check variable names and spelling.",
+    "example": "x = 5; print(x)"
+  },
+  {
+    "pattern": "IndentationError",
+    "language": "Python",
+    "explanation": "Your code is not properly indented. In Python, indentation defines code blocks, so incorrect spaces or tabs cause this error.",
+    "hint": "Make sure all code blocks use consistent indentation (either spaces or tabs, not both).",
+    "example": "if True:\\n    print('Hello')\\n  print('World')  # \u274c Wrong indentation here",
+    "frequency": 2
+  }
+]
